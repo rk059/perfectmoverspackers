@@ -1,0 +1,15 @@
+{
+  "name": "Perfect Movers and Packers",
+  "short_name": "Perfect Movers",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#fffefa",
+  "theme_color": "#0f2a4a",
+  "icons": [
+    {
+      "src": "/perfect-movers-packers-logo/png/favicon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
